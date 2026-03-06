@@ -1,0 +1,211 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--white);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; transition: var(--transition); }
+ul { list-style: none; }
+
+/* --- Header & Nav --- */
+.header {
+    background: var(--white);
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo { height: 60px; width: auto; }
+
+.header nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+.header nav ul li a {
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+}
+
+.header nav ul li a:hover { color: var(--primary); }
+
+.jumbo img { height: 45px; }
+
+/* --- Section About --- */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 20px;
+}
+
+.about img {
+    width: 45%;
+    border-radius: 12px;
+    box-shadow: 15px 15px 0px var(--primary);
+}
+
+.about-content h1 {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 14px 30px;
+    border-radius: 4px;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+.btn:hover { background: black; transform: translateY(-3px); }
+
+/* --- Section Actualités --- */
+.main-actualites {
+    background: var(--light);
+    padding: 80px 0;
+}
+
+.main-actualites h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2rem;
+    position: relative;
+}
+
+.actualites-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.actualite {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    transition: var(--transition);
+    border: 1px solid #eee;
+}
+
+.actualite:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+.actualite img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.actualite h3 { color: var(--primary); margin-bottom: 15px; }
+
+.center-btn { text-align: center; margin-top: 50px; }
+
+.btn-secondary {
+    padding: 12px 35px;
+    border: 2px solid var(--primary);
+    background: transparent;
+    color: var(--primary);
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-secondary:hover { background: var(--primary); color: var(--white); }
+
+/* --- Section Références --- */
+.main-reference { padding: 80px 0; text-align: center; }
+
+.image-reference {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.image-reference img {
+    height: 50px;
+    filter: grayscale(100%);
+    opacity: 0.6;
+}
+
+.image-reference img:hover { filter: grayscale(0); opacity: 1; }
+
+/* --- Footer --- */
+.footer {
+    background: var(--dark);
+    color: var(--white);
+    padding: 70px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer h2 { color: var(--primary); font-size: 1.1rem; margin-bottom: 20px; }
+
+.contenu img { height: 45px; margin-bottom: 20px; }
+
+.contacter p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.contacter img { width: 20px; filter: brightness(0) invert(1); }
+
+.social-icons { display: flex; gap: 15px; }
+.social-icons img { width: 32px; }
+
+.copyright {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid #333;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 768px) {
+    .nav-flex { flex-direction: column; gap: 20px; }
+    .header nav ul { flex-wrap: wrap; justify-content: center; gap: 15px; }
+    .about { flex-direction: column; text-align: center; }
+    .about img { width: 100%; box-shadow: 10px 10px 0 var(--primary); }
+    .jumbo { display: none; }
+}
